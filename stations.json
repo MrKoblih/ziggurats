@@ -1,0 +1,14 @@
+{
+    "stations": [
+        {
+            "url": "https://icecast6.play.cz/casrock128.mp3",
+            "title": "89.5 CAS ROCK",
+            "name": "CAS Rock"
+        },
+        {
+            "url": "https://live.leanstream.co/CFOXFM-MP3",
+            "title": "99.3 CFOX",
+            "name": "99.3 CFOX"
+        }
+    ]
+}
